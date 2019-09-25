@@ -1,5 +1,5 @@
 ## Meeting 1
-* To Obtain data we can use CAFCA, which streams the data.
+* To Obtain data we can use KAFCA, which streams the data.
 * Allows topics to injest data
 
 Sprint 1:
