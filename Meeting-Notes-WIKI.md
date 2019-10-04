@@ -1,6 +1,6 @@
 ## Meeting 1
-* To Obtain data we can use KAFCA, which streams the data.
-* Allows topics to injest data
+* To Obtain data we can use KAFKA, which streams the data.
+* Allows topics to ingest data
 
 Sprint 1:
 Data Collection (2 weeks)
@@ -11,7 +11,7 @@ Data Collection (2 weeks)
 * Filter out data with keywords given to put appropriate data in our data set
 * Install NEO4J to start playing around with the data 
 * Construct schema to use for NEO4J before starting
-* Finish injestion of data
+* Finish ingestion of data
 
 
 
