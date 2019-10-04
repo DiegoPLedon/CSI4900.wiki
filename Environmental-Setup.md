@@ -1,10 +1,7 @@
-Environment:
-
-Python 3.7.2
-
-JDK 13
-
-Installed Kafka
+Environment (As of 03/10/2019):
+* Python 3.7.2
+* JDK 13
+* Kafka 2.3.0
 
 Python libraries:
 * KAFKA: pip install kafka-python
