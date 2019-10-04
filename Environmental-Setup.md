@@ -1,6 +1,7 @@
 Environment:
 
 Python 3.7.2
+
 JDK 13
 Installed Kafka
 
