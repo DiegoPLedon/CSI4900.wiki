@@ -13,5 +13,9 @@ Data Collection (2 weeks)
 * Construct schema to use for NEO4J before starting
 * Finish ingestion of data
 
+## Meeting 3 (01/11/2019)
+* After finishing NEO4J connection, work on twitter API to make dummy accounts with dummy data for the presentation
+* Work on NEO4J Queries 
+
 
 
