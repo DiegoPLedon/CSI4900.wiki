@@ -8,3 +8,9 @@ Python libraries:
 * tweepy: pip install tweepy
 * twitter: pip install python-twitter
 * neo4j: pip install neo4j
+
+Additional
+* Zookeeper
+* KAFKA
+* Docker
+* Neo4j
