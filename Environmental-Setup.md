@@ -7,3 +7,4 @@ Python libraries:
 * KAFKA: pip install kafka-python
 * tweepy: pip install tweepy
 * twitter: pip install python-twitter
+* neo4j: pip install neo4j
